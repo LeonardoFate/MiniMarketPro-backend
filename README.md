@@ -294,11 +294,3 @@ const login = async (usuario, contrasena) => {
   return data.success;
 };
 ```
-
-## 📞 Soporte
-
-Para reportar problemas o solicitar características, crear un issue en el repositorio del proyecto.
-
----
-
-¡Backend listo para usar! 🎉
